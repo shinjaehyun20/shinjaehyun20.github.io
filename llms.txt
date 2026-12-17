@@ -18,4 +18,8 @@
 - [PyQuadDir v3.5.0 (Windows x64)](https://github.com/shinjaehyun20/PyQuadDir/releases): 4-pane file explorer with Quick Search, Google Drive shared folders, and Delivery Diff
 - [쉬운 IT 개념 도감 (Tistory Blog)](https://jaehyunshin.tistory.com/): Korean technical guides on AI systems, architecture, and developer workflows
 - [YouTube (@shinjaehyun2018)](https://www.youtube.com/@shinjaehyun2018): Short-form & tech walkthroughs
+- [LinkedIn (/in/shinjaehyun2018)](https://www.linkedin.com/in/shinjaehyun2018/): Professional profile, architecture & AI engineering articles
+- [X (@shinjaehyun2018)](https://x.com/shinjaehyun2018): Quick tech threads & release updates
+- [Instagram (@jh_shinz)](https://www.instagram.com/jh_shinz/): Visual IT diagrams & card news
+- [Threads (@jh_shinz)](https://www.threads.com/@jh_shinz): Conversational tech notes & updates
 - [GitHub Profile (@shinjaehyun20)](https://github.com/shinjaehyun20): 20 public repositories
