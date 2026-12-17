@@ -1,0 +1,21 @@
+# Jaehyun Shin (신재현) — Public Web Apps, Games & AI Tools Hub
+
+> Root directory for Jaehyun Shin's public GitHub Pages web apps, Windows utilities, technical blog, and YouTube channel.
+
+## Live Web Apps (GitHub Pages)
+
+- [장윤이 게임 놀이터 (Jangyoon's Game Arcade)](https://shinjaehyun20.github.io/jangyoon-s-game/): 418 free browser games for kids & families (Three.js 3D, 2P racing, Korean learning) — [llms.txt](https://shinjaehyun20.github.io/jangyoon-s-game/llms.txt)
+- [ASTRA ARCADE](https://shinjaehyun20.github.io/astra-arcade/): 8 original 1P/2P browser arcade games with offline PWA support — [llms.txt](https://shinjaehyun20.github.io/astra-arcade/llms.txt)
+- [Aether Bastion 3D](https://shinjaehyun20.github.io/codex-aether-bastion/): Browser 3D tower defense game (Three.js / WebGL)
+- [AI Workflow Kits](https://shinjaehyun20.github.io/ai-workflow-kits/): Multi-runtime schemas, repair loops, and safety scanners for AI coding agents
+- [Design Contract Studio](https://shinjaehyun20.github.io/design-contract-studio/): Browser-based PowerPoint canvas applying brand rules
+- [Jangyoon Library](https://shinjaehyun20.github.io/jangyoon-Library/): Korean-English children's storybook webbook pipeline
+- [Personality Playroom](https://shinjaehyun20.github.io/personality-playroom/): Interactive Korean personality playroom web app
+- [한글 타이핑 학습 게임](https://shinjaehyun20.github.io/02-hangul-typing-game/): Elementary Korean typing practice game
+
+## Desktop Tools, Blog & Channels
+
+- [PyQuadDir v3.5.0 (Windows x64)](https://github.com/shinjaehyun20/PyQuadDir/releases): 4-pane file explorer with Quick Search, Google Drive shared folders, and Delivery Diff
+- [쉬운 IT 개념 도감 (Tistory Blog)](https://jaehyunshin.tistory.com/): Korean technical guides on AI systems, architecture, and developer workflows
+- [YouTube (@shinjaehyun2018)](https://www.youtube.com/@shinjaehyun2018): Short-form & tech walkthroughs
+- [GitHub Profile (@shinjaehyun20)](https://github.com/shinjaehyun20): 20 public repositories
